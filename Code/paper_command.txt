@@ -1,0 +1,42 @@
+###################### The Command List ######################
+The commands for ROME to reproduce the experimental results.
+###################### The Command List ######################
+
+############################# CIFAR-10 Start #############################
+
+CIFAR10/1:
+python3 -u VULCAN_cifar10.py --dataset CIFAR10 --model ConvNet --ipc 1 --dsa_strategy color_crop_cutout_flip_scale_rotate --init real --net_num 1 --adv_ratio 1 --alpha 0.3 --lr_img 0.2 --num_exp 1 --num_eval 5 --net_train_real --eval_interval 100 --outer_loop 1 --mismatch_lambda 0 --net_decay --embed_last 1000 --syn_ce --ce_weight 0.5 --train_net_num 1 --batch_real 5000 --net_generate_interval 5 --aug --fetch_net_num 1
+
+CIFAR10/10:
+python3 -u VULCAN_cifar10.py --dataset CIFAR10 --model ConvNet --ipc 10 --dsa_strategy color_crop_cutout_flip_scale_rotate --init real --net_num 1 --adv_ratio 1 --alpha 0.3 --lr_img 0.2 --num_exp 1 --num_eval 5 --net_train_real --eval_interval 100 --outer_loop 1 --mismatch_lambda 0 --net_decay --embed_last 1000 --syn_ce --ce_weight 0.5 --train_net_num 1 --fetch_net_num 1
+
+CIFAR10/50: 
+python3 -u VULCAN_cifar10.py --dataset CIFAR10 --model ConvNet --ipc 50 --dsa_strategy color_crop_cutout_flip_scale_rotate --init real --net_num 1 --adv_ratio 1 --alpha 0.3 --lr_img 0.2 --num_exp 1 --num_eval 5 --net_train_real --eval_interval 500 --outer_loop 1 --mismatch_lambda 0 --net_decay --embed_last 1000 --syn_ce --ce_weight 0.1 --train_net_num 1 --fetch_net_num 1
+
+############################# CIFAR-10 End #############################
+
+############################# CIFAR-100 Start #############################
+
+CIFAR100/1:
+python3 -u VULCAN_cifar100.py --dataset CIFAR100 --model ConvNet --ipc 1 --dsa_strategy color_crop_cutout_flip_scale_rotate --init real --net_num 1 --adv_ratio 1 --alpha 0.3 --lr_img 0.2 --num_exp 1 --num_eval 5 --net_train_real --eval_interval 100 --outer_loop 1 --mismatch_lambda 0 --net_decay --embed_last 1000 --syn_ce --ce_weight 0.5 --train_net_num 1 --batch_real 5000 --net_generate_interval 5 --aug --fetch_net_num 1
+
+CIFAR100/10:
+python3 -u VULCAN_cifar100.py --dataset CIFAR100 --model ConvNet --ipc 10 --dsa_strategy color_crop_cutout_flip_scale_rotate --init real --net_num 1 --adv_ratio 1 --alpha 0.3 --lr_img 0.2 --num_exp 1 --num_eval 5 --net_train_real --eval_interval 100 --outer_loop 1 --mismatch_lambda 0 --net_decay --embed_last 1000 --syn_ce --ce_weight 0.1 --train_net_num 1 --model_train_steps 50 --net_num 100 --fetch_net_num 1
+
+CIFAR100/50:
+python3 -u VULCAN_cifar100.py --dataset CIFAR100 --model ConvNet --ipc 50 --dsa_strategy color_crop_cutout_flip_scale_rotate --init real --net_num 1 --adv_ratio 1 --alpha 0.3 --lr_img 0.2 --num_exp 1 --num_eval 5 --net_train_real --eval_interval 500 --outer_loop 1 --mismatch_lambda 0 --net_decay --embed_last 1000 --syn_ce --ce_weight 0.1 --train_net_num 1 --model_train_steps 50 --fetch_net_num 1
+
+############################# CIFAR-100 End #############################
+
+############################# Tiny-ImageNet Start #############################
+
+TinyImageNet/1:
+python3 -u VULCAN_tiny.py --dataset TinyImageNet --model ConvNet --ipc 1 --dsa_strategy color_crop_cutout_flip_scale_rotate --init real --net_num 1 --adv_ratio 1 --alpha 0.3 --lr_img 0.2 --num_exp 1 --num_eval 5 --net_train_real --eval_interval 100  --outer_loop 1 --mismatch_lambda 0 --net_decay --embed_last 1000 --syn_ce --ce_weight 0.5 --train_net_num 1 --aug --fetch_net_num 1
+
+TinyImageNet/10:
+python3 -u VULCAN_tiny.py --dataset TinyImageNet --model ConvNet --ipc 10 --dsa_strategy color_crop_cutout_flip_scale_rotate --init real --net_num 1 --adv_ratio 1 --alpha 0.3 --lr_img 0.2 --num_exp 1 --num_eval 5 --net_train_real --eval_interval 500 --outer_loop 1 --mismatch_lambda 0 --net_decay --embed_last 1000 --syn_ce --ce_weight 0.5 --train_net_num 1 --model_train_steps 50 --fetch_net_num 1
+
+TinyImageNet/50:
+python3 -u VULCAN_tiny.py --dataset TinyImageNet --model ConvNet --ipc 50 --dsa_strategy color_crop_cutout_flip_scale_rotate --init real --net_num 1 --adv_ratio 1 --alpha 0.3 --lr_img 0.2 --num_exp 1 --num_eval 5 --net_train_real --eval_interval 1000 --outer_loop 1 --mismatch_lambda 0 --net_decay --embed_last 1000 --syn_ce --ce_weight 0.8 --train_net_num 1 --model_train_steps 50 --fetch_net_num 1
+
+############################# Tiny-ImageNet End #############################
